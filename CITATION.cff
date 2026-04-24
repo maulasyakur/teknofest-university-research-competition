@@ -1,0 +1,32 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Detecting Bottlenecks and Generating Design
+  Recommendations in E-Learning Using Student Behavioral
+  Traces 
+message: >-
+  If you use this software for your research, please cite it
+  as below.
+type: software
+authors:
+  - given-names: Nadita Raisha Syarfina
+    email: nadita.raisha@gmail.com
+    affiliation: Ankara University
+  - given-names: Maula Ahmad Syakur
+    email: maulaahmad18@gmail.com
+    affiliation: Hacettepe University
+  - given-names: Muhammad Ahsanul Iman
+    email: mahsanul02@gmail.com
+    affiliation: Middle East Technical University
+  - given-names: Amirotul Izzah
+    email: guinevereevoleth@gmail.com
+    affiliation: Ankara Yıldırım Beyazit University
+url: >-
+  https://github.com/maulasyakur/teknofest-university-research-competition
+repository: >-
+  https://github.com/maulasyakur/teknofest-university-research-competition
+license: MIT
+version: 1.0.0
+date-released: '2026-04-23'
